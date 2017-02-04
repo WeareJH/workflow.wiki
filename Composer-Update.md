@@ -9,6 +9,8 @@ Usage:
 
 Under the hood this will run the following command and will also pass on the verbosity flag if set
 
-`docker exec -u www-data container-name composer update -o`
+```
+docker exec -u www-data container-name composer update -o
+```
 
 
