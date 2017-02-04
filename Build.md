@@ -7,9 +7,13 @@ Usage:
 
 Under the hood this will run the following command
 
-`docker build -t image/name -f app.php.dockerfile ./`
+```
+docker build -t image/name -f app.php.dockerfile ./
+```
 
 or if you use the production flag `-p` it would run 
 
-`docker build -t image/name -f app.php.dockerfile --build-arg BUILD_ENV=prod ./`
+```
+docker build -t image/name -f app.php.dockerfile --build-arg BUILD_ENV=prod ./
+```
 
