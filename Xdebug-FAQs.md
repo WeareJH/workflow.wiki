@@ -1,5 +1,3 @@
-# Xdebug FAQs
-
 
 ## What if I'm not hitting any breakpoints?
 1) First check the `local.env` file and ensure it contains the following line under `## Xdebug config`
